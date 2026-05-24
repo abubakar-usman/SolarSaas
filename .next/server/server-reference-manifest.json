@@ -1,5 +1,46 @@
 {
-  "node": {},
+  "node": {
+    "03c8cbe657f88c0fa5a8713039ddf1c23f76a574": {
+      "workers": {
+        "app/dashboard/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CResident%5C%5CDocuments%5C%5Csolar-project%5C%5Capp%5C%5Cactions%5C%5Cproject-actions.ts%22%2C%5B%22createProject%22%2C%22getActiveProjects%22%2C%22updateProjectStatus%22%2C%22deleteProject%22%5D%5D%5D&__client_imported__=!",
+        "app/dashboard/survey/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CResident%5C%5CDocuments%5C%5Csolar-project%5C%5Capp%5C%5Cactions%5C%5Cproject-actions.ts%22%2C%5B%22createProject%22%2C%22getActiveProjects%22%2C%22updateProjectStatus%22%2C%22deleteProject%22%5D%5D%5D&__client_imported__=!"
+      },
+      "layer": {
+        "app/dashboard/page": "rsc",
+        "app/dashboard/survey/page": "rsc"
+      }
+    },
+    "1c79834edbd695a686ea60652fa5b665305166c0": {
+      "workers": {
+        "app/dashboard/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CResident%5C%5CDocuments%5C%5Csolar-project%5C%5Capp%5C%5Cactions%5C%5Cproject-actions.ts%22%2C%5B%22createProject%22%2C%22getActiveProjects%22%2C%22updateProjectStatus%22%2C%22deleteProject%22%5D%5D%5D&__client_imported__=!",
+        "app/dashboard/survey/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CResident%5C%5CDocuments%5C%5Csolar-project%5C%5Capp%5C%5Cactions%5C%5Cproject-actions.ts%22%2C%5B%22createProject%22%2C%22getActiveProjects%22%2C%22updateProjectStatus%22%2C%22deleteProject%22%5D%5D%5D&__client_imported__=!"
+      },
+      "layer": {
+        "app/dashboard/page": "rsc",
+        "app/dashboard/survey/page": "rsc"
+      }
+    },
+    "2b3b2237b1e55a56fc21ea94bf01564a0d1a9558": {
+      "workers": {
+        "app/dashboard/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CResident%5C%5CDocuments%5C%5Csolar-project%5C%5Capp%5C%5Cactions%5C%5Cproject-actions.ts%22%2C%5B%22createProject%22%2C%22getActiveProjects%22%2C%22updateProjectStatus%22%2C%22deleteProject%22%5D%5D%5D&__client_imported__=!",
+        "app/dashboard/survey/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CResident%5C%5CDocuments%5C%5Csolar-project%5C%5Capp%5C%5Cactions%5C%5Cproject-actions.ts%22%2C%5B%22createProject%22%2C%22getActiveProjects%22%2C%22updateProjectStatus%22%2C%22deleteProject%22%5D%5D%5D&__client_imported__=!"
+      },
+      "layer": {
+        "app/dashboard/page": "rsc",
+        "app/dashboard/survey/page": "rsc"
+      }
+    },
+    "80e88dab36ba6b9909345652e7d2d3ee1585de5d": {
+      "workers": {
+        "app/dashboard/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CResident%5C%5CDocuments%5C%5Csolar-project%5C%5Capp%5C%5Cactions%5C%5Cproject-actions.ts%22%2C%5B%22createProject%22%2C%22getActiveProjects%22%2C%22updateProjectStatus%22%2C%22deleteProject%22%5D%5D%5D&__client_imported__=!",
+        "app/dashboard/survey/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CResident%5C%5CDocuments%5C%5Csolar-project%5C%5Capp%5C%5Cactions%5C%5Cproject-actions.ts%22%2C%5B%22createProject%22%2C%22getActiveProjects%22%2C%22updateProjectStatus%22%2C%22deleteProject%22%5D%5D%5D&__client_imported__=!"
+      },
+      "layer": {
+        "app/dashboard/page": "rsc",
+        "app/dashboard/survey/page": "rsc"
+      }
+    }
+  },
   "edge": {},
-  "encryptionKey": "6qWhKJxOMAlbfNy+GpWGFrgzzbevrHRbR8JgR3RfJug="
+  "encryptionKey": "tLsPNYpprthId/PmH/THlC7/RA3n1heZDSbHfOkRcqM="
 }
